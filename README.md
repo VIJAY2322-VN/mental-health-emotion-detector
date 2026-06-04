@@ -49,4 +49,4 @@ python app.py
 This project is open-source and intended for educational and supportive purposes.
 
 ---
-*Disclaimer: This tool is not a substitute for professional medical advice, diagnosis, or treatment.*
+*Disclaimer: This tool is not a substitute for professional medical advice, diagnosis, or treatment for the people.*
